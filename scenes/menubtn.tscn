@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://3nrlwhs6fe05"]
+
+[ext_resource type="Texture2D" uid="uid://d4cuvb70njhgs" path="res://assets/ui/btn_base.png" id="1_x8qoa"]
+[ext_resource type="Texture2D" uid="uid://duucmx3attl0a" path="res://assets/ui/star_1.png" id="2_aaa3k"]
+[ext_resource type="Script" uid="uid://b30jbte8scl4i" path="res://scenes/menubtn.gd" id="2_ojyd2"]
+[ext_resource type="Texture2D" uid="uid://djeuetne65tku" path="res://assets/ui/star_2.png" id="3_ojyd2"]
+[ext_resource type="FontFile" uid="uid://dpjb4iui81tai" path="res://assets/ui/fonts/AutourOne-Regular.ttf" id="4_stc5d"]
+
+[node name="Menubtn" type="TextureButton" unique_id=771080358]
+anchors_preset = -1
+anchor_left = 0.24900001
+anchor_top = 0.80300003
+anchor_right = 0.24900001
+anchor_bottom = 0.80300003
+offset_left = -219.08002
+offset_top = -60.850037
+offset_right = 217.91998
+offset_bottom = 60.149963
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("1_x8qoa")
+script = ExtResource("2_ojyd2")
+
+[node name="Star1" type="TextureRect" parent="." unique_id=1124929860]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -237.5
+offset_top = -90.5
+offset_right = -143.5
+offset_bottom = 3.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_aaa3k")
+
+[node name="Star2" type="TextureRect" parent="." unique_id=899542291]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -194.5
+offset_top = -15.5
+offset_right = -121.5
+offset_bottom = 57.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_ojyd2")
+
+[node name="Label" type="Label" parent="." unique_id=725384367]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -35.0
+offset_right = 68.0
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.7411765, 0.56078434, 0.6117647, 1)
+theme_override_fonts/font = ExtResource("4_stc5d")
+theme_override_font_sizes/font_size = 50
+text = "Start"
