@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://8ev6evbia0px"]
+
+[ext_resource type="Script" uid="uid://okevvuetcq28" path="res://scenes/dotanim.gd" id="1_c2u1v"]
+[ext_resource type="PackedScene" uid="uid://bl4rvt5mwaqte" path="res://scenes/backbtn.tscn" id="2_yjkok"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yjkok"]
+load_path = "res://.godot/imported/bg_dots_tiles.png-0b0c7055ddc0ed7f286ee56805d41947.ctex"
+
+[node name="Control" type="Control" unique_id=1735647361]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=713080723]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0.92941177, 0.93333334, 1)
+
+[node name="DotsTiles" type="Control" parent="." unique_id=1215607168]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dots" type="TextureRect" parent="DotsTiles" unique_id=1156262774]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CompressedTexture2D_yjkok")
+expand_mode = 1
+stretch_mode = 1
+script = ExtResource("1_c2u1v")
+
+[node name="back_btn" parent="DotsTiles" unique_id=1071206654 instance=ExtResource("2_yjkok")]
+layout_mode = 1
+grow_horizontal = 1
+grow_vertical = 1

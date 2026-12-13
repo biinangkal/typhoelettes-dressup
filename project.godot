@@ -11,8 +11,14 @@ config_version=5
 [application]
 
 config/name="typhoelettes-dressup"
+run/main_scene="uid://b0if7b1yc7385"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Transition="*uid://bwjscaeqtj4ur"
+SceneManager="*uid://d128pcljsrwv8"
 
 [display]
 

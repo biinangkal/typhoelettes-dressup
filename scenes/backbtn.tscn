@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bl4rvt5mwaqte"]
+
+[ext_resource type="Texture2D" uid="uid://desktjgov05gx" path="res://assets/ui/btn_back.png" id="1_pru84"]
+[ext_resource type="Script" uid="uid://bs5vs66wm5leq" path="res://scenes/backbtn.gd" id="2_m3d5b"]
+
+[node name="back_btn" type="TextureButton" unique_id=1071206654]
+anchors_preset = -1
+anchor_left = 0.045
+anchor_top = 0.091000006
+anchor_right = 0.045
+anchor_bottom = 0.091000006
+offset_left = -49.4
+offset_top = -49.450005
+offset_right = 48.6
+offset_bottom = 48.549995
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("1_pru84")
+script = ExtResource("2_m3d5b")

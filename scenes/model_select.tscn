@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://cv3v2eck60sbu"]
 
-[ext_resource type="Script" uid="uid://okevvuetcq28" path="res://scenes/dotanim.gd" id="1_67jrp"]
+[ext_resource type="Script" uid="uid://okevvuetcq28" path="res://scenes/dotanim.gd" id="1_7s11a"]
+[ext_resource type="Texture2D" uid="uid://b5518joejddv4" path="res://assets/ui/title_choose.png" id="2_vh6mw"]
+[ext_resource type="PackedScene" uid="uid://bl4rvt5mwaqte" path="res://scenes/backbtn.tscn" id="3_vh6mw"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_u1kr0"]
 load_path = "res://.godot/imported/bg_dots_tiles.png-0b0c7055ddc0ed7f286ee56805d41947.ctex"
@@ -41,4 +43,24 @@ grow_vertical = 2
 texture = SubResource("CompressedTexture2D_u1kr0")
 expand_mode = 1
 stretch_mode = 1
-script = ExtResource("1_67jrp")
+script = ExtResource("1_7s11a")
+
+[node name="choose_title" type="TextureRect" parent="." unique_id=748750529]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.102000006
+anchor_right = 0.5
+anchor_bottom = 0.102000006
+offset_left = -537.0
+offset_top = -66.9
+offset_right = 537.0
+offset_bottom = 66.1
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_vh6mw")
+
+[node name="back_btn" parent="." unique_id=1071206654 instance=ExtResource("3_vh6mw")]
+layout_mode = 1
+grow_horizontal = 1
+grow_vertical = 1

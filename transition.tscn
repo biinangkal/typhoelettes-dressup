@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bwa6j6y5kjbyc"]
+
+[ext_resource type="Script" uid="uid://bwjscaeqtj4ur" path="res://transition.gd" id="1_2gi1b"]
+
+[node name="Transition" type="CanvasLayer" unique_id=217895248]
+layer = 100
+script = ExtResource("1_2gi1b")
+
+[node name="Wipe" type="ColorRect" parent="." unique_id=242198470]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.7882353, 0.627451, 0.65882355, 1)

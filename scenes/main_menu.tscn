@@ -132,18 +132,17 @@ text = "Options"
 
 [node name="gallery_btn" parent="." unique_id=308570689 instance=ExtResource("9_5dd4i")]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = 267.0
-offset_top = 227.0
-offset_right = 704.0
-offset_bottom = 348.0
+anchor_left = 0.753
+anchor_right = 0.753
+offset_left = -218.76001
+offset_right = 218.23999
 
 [node name="Label" parent="gallery_btn" index="2" unique_id=725384367]
 text = "Gallery"
+
+[connection signal="pressed" from="start_btn" to="." method="_on_start_btn_pressed"]
+[connection signal="pressed" from="options_btn" to="." method="_on_options_btn_pressed"]
+[connection signal="pressed" from="gallery_btn" to="." method="_on_gallery_btn_pressed"]
 
 [editable path="start_btn"]
 [editable path="options_btn"]

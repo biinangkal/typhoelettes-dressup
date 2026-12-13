@@ -50,3 +50,17 @@ func _ready():
 		t.tween_property(b, "scale", Vector2.ONE, 0.5)\
 		 .set_delay(delay).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 		delay += 0.20 # Staggers Start -> Options -> Gallery
+
+func _on_start_btn_pressed():
+	await get_tree().create_timer(0.15).timeout  
+	Transition.change_scene("res://scenes/model_select.tscn")
+
+
+func _on_options_btn_pressed():
+	await get_tree().create_timer(0.15).timeout
+	Transition.change_scene("res://scenes/options.tscn")
+
+
+func _on_gallery_btn_pressed():
+	await get_tree().create_timer(0.15).timeout
+	Transition.change_scene("res://scenes?gallery.tscn")
