@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://okevvuetcq28" path="res://scenes/dotanim.gd" id="1_7s11a"]
 [ext_resource type="Texture2D" uid="uid://b5518joejddv4" path="res://assets/ui/title_choose.png" id="2_vh6mw"]
 [ext_resource type="PackedScene" uid="uid://bl4rvt5mwaqte" path="res://scenes/backbtn.tscn" id="3_vh6mw"]
+[ext_resource type="PackedScene" uid="uid://bhcv3kvoudq2e" path="res://charSelButton.tscn" id="4_7g2xc"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_u1kr0"]
 load_path = "res://.godot/imported/bg_dots_tiles.png-0b0c7055ddc0ed7f286ee56805d41947.ctex"
@@ -64,3 +65,19 @@ texture = ExtResource("2_vh6mw")
 layout_mode = 1
 grow_horizontal = 1
 grow_vertical = 1
+
+[node name="Character" parent="." unique_id=1175047533 instance=ExtResource("4_7g2xc")]
+layout_mode = 1
+offset_left = 284.0
+offset_top = 358.0
+offset_right = 324.0
+offset_bottom = 398.0
+scale = Vector2(0.9, 0.9)
+
+[node name="Character" parent="Character" unique_id=62912587 instance=ExtResource("4_7g2xc")]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 358.0
+offset_right = 324.0
+offset_bottom = 398.0
+scale = Vector2(0.9, 0.9)

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bhcv3kvoudq2e"]
+
+[ext_resource type="Script" uid="uid://b2cktbxb61pg3" path="res://character.gd" id="1_6p3ap"]
+[ext_resource type="Texture2D" uid="uid://c57rk56tjnkrg" path="res://assets/ui/characterselect/angela1.png" id="1_wdnsx"]
+[ext_resource type="Texture2D" uid="uid://qep3taeq0yty" path="res://assets/ui/characterselect/charselbubbles/angela3.png" id="2_6p3ap"]
+
+[node name="Character" type="Control" unique_id=1175047533]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 732.0
+offset_right = 772.0
+offset_bottom = 40.0
+script = ExtResource("1_6p3ap")
+
+[node name="FaceButton" type="TextureButton" parent="." unique_id=440018808]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -214.0
+offset_top = -214.0
+offset_right = 214.0
+offset_bottom = 214.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("1_wdnsx")
+
+[node name="ChatBubble" type="TextureRect" parent="." unique_id=1536189172]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -242.0
+offset_top = -226.0
+offset_right = -27.0
+offset_bottom = -83.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_6p3ap")

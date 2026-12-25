@@ -32,5 +32,5 @@ func _on_button_up() -> void:
 	tween.tween_property(self, "scale", Vector2(0.95, 0.95), 0.15)
 
 func _on_pressed() -> void:
-	if target_scene != "":
-		get_tree().change_scene_to_file(target_scene)
+	await get_tree().create_timer(0.15).timeout
+	Transition.change_scene("res://scenes/main_menu.tscn")

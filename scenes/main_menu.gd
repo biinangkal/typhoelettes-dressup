@@ -10,7 +10,7 @@ extends Control
 @onready var gallery_btn = $gallery_btn
 
 func _ready():
-	# 1. Animate Title Parts (dropping down from above)
+	# title parts
 	var parts = [plaque, dressup, typhoe, by]
 	var end_pos = {}
 	for p in parts:
@@ -20,20 +20,20 @@ func _ready():
 		p.position.y -= 80
 		p.scale = Vector2(0.5, 0.5)
 
-	# 2. Setup Buttons (rising up slightly from below)
+	# buttons
 	var buttons = [start_btn, options_btn, gallery_btn]
 	var btn_end_pos = {}
 	for b in buttons:
 		btn_end_pos[b] = b.position
 		b.pivot_offset = b.size / 2
 		b.modulate.a = 0.0
-		b.position.y += 40 # Starts slightly lower so it pops UP
+		b.position.y += 40 # Starts slightly lower so it pops up
 		b.scale = Vector2(0.5, 0.5)
 
 	var t = create_tween().set_parallel(true)
 	var delay = 0.0
 	
-	# Title sequence
+	# title
 	for p in parts:
 		t.tween_property(p, "position:y", end_pos[p].y, 0.6)\
 		 .set_delay(delay).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
@@ -42,7 +42,7 @@ func _ready():
 		t.tween_property(p, "scale", Vector2.ONE, 0.6)\
 		 .set_delay(delay).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 
-	# Button sequence (continues right after the title finishes!)
+	# Button sequence (continues right after the title finishes)
 	for b in buttons:
 		t.tween_property(b, "position:y", btn_end_pos[b].y, 0.5)\
 		 .set_delay(delay).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
@@ -63,4 +63,4 @@ func _on_options_btn_pressed():
 
 func _on_gallery_btn_pressed():
 	await get_tree().create_timer(0.15).timeout
-	Transition.change_scene("res://scenes?gallery.tscn")
+	Transition.change_scene("res://scenes/gallery.tscn")
